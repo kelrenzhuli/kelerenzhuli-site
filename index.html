@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人柱力可乐的小站</title>
+<meta name="description" content="人柱力可乐的个人小站：咖啡、游戏与 AI 工具。">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: radial-gradient(1200px 800px at 20% 10%, #2b3a67 0%, transparent 60%),
+                radial-gradient(1000px 700px at 85% 90%, #5b2a4a 0%, transparent 55%),
+                linear-gradient(160deg, #0e1220 0%, #161c30 100%);
+    color: #eef1f8;
+    padding: 24px;
+  }
+  .card {
+    max-width: 560px; width: 100%;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 24px;
+    padding: 48px 40px;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 24px 60px rgba(0,0,0,.45);
+  }
+  .avatar {
+    width: 84px; height: 84px; margin: 0 auto 20px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 40px;
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    box-shadow: 0 10px 28px rgba(239,68,68,.4);
+  }
+  h1 { font-size: 32px; letter-spacing: .04em; margin-bottom: 10px; }
+  .tagline { color: #aeb8d4; font-size: 15px; letter-spacing: .28em; margin-bottom: 26px; }
+  p { color: #cdd5ea; line-height: 1.9; font-size: 16px; margin-bottom: 28px; }
+  .chips { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px; }
+  .chip {
+    padding: 7px 16px; border-radius: 999px; font-size: 14px;
+    background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14);
+    color: #dbe2f4;
+  }
+  a.btn {
+    display: inline-block; padding: 12px 30px; border-radius: 999px;
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    color: #fff; text-decoration: none; font-weight: 600; font-size: 15px;
+    transition: transform .15s ease, box-shadow .15s ease;
+    box-shadow: 0 8px 22px rgba(239,68,68,.35);
+  }
+  a.btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(239,68,68,.45); }
+  footer { margin-top: 36px; color: #7e89a8; font-size: 13px; line-height: 1.8; }
+  footer .domain { color: #aeb8d4; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="avatar">🥤</div>
+    <h1>人柱力可乐</h1>
+    <div class="tagline">咖啡 · 游戏 · AI</div>
+    <p>欢迎来到我的小站。这里会慢慢记录摩卡壶煮咖啡的心得、游戏里的日常，
+       以及折腾各种 AI 工具的实验。站点刚开张，内容正在路上。</p>
+    <div class="chips">
+      <span class="chip">☕ 摩卡壶咖啡</span>
+      <span class="chip">🎮 原神 / 塔科夫</span>
+      <span class="chip">🤖 AI 工具实验</span>
+    </div>
+    <a class="btn" href="https://github.com/kelrenzhuli">去我的 GitHub 看看</a>
+    <footer>
+      <span class="domain">kelerenzhuli.loc.cc</span><br>
+      © 2026 人柱力可乐 · 本站由 GitHub Pages 托管
+    </footer>
+  </main>
+</body>
+</html>
